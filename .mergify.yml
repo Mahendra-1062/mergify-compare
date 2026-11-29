@@ -1,5 +1,12 @@
+
 merge_protections_settings:
   auto_merge_conditions: true
 
 conflict_resolvers:
   - auto: true
+
+queue_rules:
+  - name: default
+    merge_method: merge-batch
+    queue_conditions:
+      - base=main
