@@ -7,6 +7,7 @@ from calculator import calculate_discount
 from calculator import calculate_final_price
 
 
+
 def create_order(user_id, price, quantity, discount_percentage):
     user = get_user(user_id)
 
