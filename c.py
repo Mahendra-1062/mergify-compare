@@ -1,5 +1,5 @@
 def calculate_total(price, quantity):
-    return price * quantity
+    return price * quantity * 1.9
 
 
 def calculate_tax(amount):
